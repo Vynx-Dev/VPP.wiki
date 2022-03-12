@@ -1,3 +1,24 @@
+Official Documentation for V++
+Commands:
+VAR
+AND
+OR
+XOR
+NAND
+NOT
+IF
+ELIF
+ELSE
+FOR
+TO
+STEP
+WHILE
+FUN
+THEN
+END
+RETURN
+CONTINUE
+BREAK
 # 1 - Oopify
 Example: FUN oopify(prefix) -> prefix + oop The "oop" is the prefix, so you can use it like this: FOR i = 0 TO 5 THEN
 	PRINT(join(map(["l", "sp"], oopify), ", "))
