@@ -52,5 +52,7 @@ END
 Appends a function to an element
 # 4 - Print
 I think you should know what this does lol
-# 5 - Actually running the code
+# 5 - End
+End is pretty simple, it stops the code.
+# 6 - Actually running the code
 Running the code is pretty simple, first start the shell then type RUN("FILENAME.vpp"), replace the word FILENAME with your filename of your code
